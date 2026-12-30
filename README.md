@@ -2,9 +2,9 @@
 
 **一个人，也能开四人局。** 在八个回合里，驾驶陆行舰穿过山口，寻找矿场，建设一座能移动的城市。你可以和朋友同屏或联机，也可以随时挑上三名电脑对手，离线开局。
 
-[![游城拓荒：铸基者 v1.3.0「一人成局」实机宣传片](media/NomadCity-TheFounders-v1.3.0-Cover.jpg)](https://github.com/2306345203YH/NomadCity-TheFounders/blob/main/media/NomadCity-TheFounders-v1.3.0-PV-720p.mp4)
+[![游城拓荒：铸基者 v1.3.0「一人成局」实机宣传片](media/NomadCity-TheFounders-v1.3.0-Cover.jpg)](https://github.com/2306345203YH/NomadCity-TheFounders/releases/download/v1.3.0/NomadCity-TheFounders-v1.3.0-PV-720p.mp4)
 
-**[下载 Windows 版](https://github.com/2306345203YH/NomadCity-TheFounders/releases)**　·　[观看 56 秒实机 PV](https://github.com/2306345203YH/NomadCity-TheFounders/blob/main/media/NomadCity-TheFounders-v1.3.0-PV-720p.mp4)　·　[反馈问题](https://github.com/2306345203YH/NomadCity-TheFounders/issues)
+**[下载 Windows x64 安装包（771 MB）](https://github.com/2306345203YH/NomadCity-TheFounders/releases/download/v1.3.0/NomadCity-TheFounders-v1.3.0-Windows-x64-Setup.exe)**　·　[更新说明](https://github.com/2306345203YH/NomadCity-TheFounders/releases/tag/v1.3.0)　·　[56 秒实机 PV · 1080p](https://github.com/2306345203YH/NomadCity-TheFounders/releases/download/v1.3.0/NomadCity-TheFounders-v1.3.0-PV-1080p.mp4)　·　[720p](https://github.com/2306345203YH/NomadCity-TheFounders/releases/download/v1.3.0/NomadCity-TheFounders-v1.3.0-PV-720p.mp4)　·　[反馈问题](https://github.com/2306345203YH/NomadCity-TheFounders/issues)
 
 ## v1.3.0「一人成局」
 
